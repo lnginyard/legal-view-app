@@ -1,0 +1,148 @@
+.app-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.app-header {
+  background: #fff;
+  border: 1px solid #d8dce3;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.app-header p {
+  margin: 0.5rem 0 0;
+  color: #394150;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #d8dce3;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.panel h2,
+.panel h3 {
+  margin: 0;
+}
+
+.row {
+  display: grid;
+  gap: 0.4rem;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #bcc4d1;
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+}
+
+button {
+  background: #1f55cc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 0.85rem;
+  width: fit-content;
+}
+
+button:disabled {
+  background: #8894ad;
+}
+
+.messages {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.message {
+  border-radius: 8px;
+  padding: 0.6rem;
+  border: 1px solid #d8dce3;
+}
+
+.message p {
+  margin: 0.25rem 0 0;
+  white-space: pre-line;
+}
+
+.message.user {
+  background: #eef4ff;
+}
+
+.message.lawyer {
+  background: #eefbf4;
+}
+
+.message.system {
+  background: #f4f5f7;
+}
+
+.docs-list,
+.link-list {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.grid-two {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+.fillable-area {
+  border-top: 1px solid #d8dce3;
+  padding-top: 0.8rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.camera-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.camera-preview {
+  width: min(100%, 480px);
+  border-radius: 10px;
+  border: 1px solid #bcc4d1;
+  background: #000;
+  min-height: 180px;
+}
+
+.hidden-canvas {
+  display: none;
+}
+
+.capture-result img {
+  max-width: min(100%, 480px);
+  border-radius: 10px;
+  border: 1px solid #bcc4d1;
+}
+
+@media (min-width: 820px) {
+  .grid-two {
+    grid-template-columns: 1fr 1fr;
+  }
+}
